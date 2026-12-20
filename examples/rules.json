@@ -1,0 +1,4 @@
+{
+  "net": {"kind":"sum","complete":true,"sources":{"line1":1200,"line2":-250}},
+  "delivered": {"kind":"fact","sources":{"tracking":null}}
+}

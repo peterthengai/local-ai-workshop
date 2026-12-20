@@ -1,0 +1,17 @@
+# Keep models, generated data and local configuration private by default.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/EVALUATION.md
+!/CONTRIBUTING.md
+!/pyproject.toml
+!/local_ai_workshop/
+!/local_ai_workshop/*.py
+!/tests/
+!/tests/test_*.py
+!/tests/__init__.py
+!/examples/
+!/examples/passages.jsonl
+!/examples/rules.json
+!/examples/answer.json
